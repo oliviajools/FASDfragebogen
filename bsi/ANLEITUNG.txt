@@ -1,0 +1,39 @@
+BSI-FASD – Ergebnisseite einrichten
+===================================
+
+1. HOCHLADEN (FTP)
+   Den Ordner "bsi" so wie er ist in das Web-Hauptverzeichnis von
+   fasd-fachzentrum.hamburg hochladen (dort, wo auch "counter" und "fasq" liegen).
+   Danach muss https://fasd-fachzentrum.hamburg/bsi/ den Hinweis
+   "Keine Ergebnisdaten gefunden" zeigen. Das ist richtig so.
+
+   Inhalt: index.html, bsi.js, assets/ (Logo), vendor/ (PDF-Bibliothek, lokal, MIT-Lizenz)
+
+2. LIMESURVEY: END-URL SETZEN
+   Umfrage "Das BSI-FASD – für (Erwachsene)" (ID 417717)
+   → Einstellungen → Umfrage-Texte → Feld "End-URL" → diese Zeile komplett einfügen:
+
+https://fasd-fachzentrum.hamburg/bsi/#v=1&f={FLKI.NAOK}{FLMA.NAOK}{FLAV.NAOK}{FLSC.NAOK}{FLVO.NAOK}{FLSU.NAOK}{FLBE.NAOK}{FLWO.NAOK}{FLPS.NAOK}&ma={NMA.NAOK}&av={NAV.NAOK}&ps={NPS.NAOK}&k={KRIT.NAOK}&a={ALTER.NAOK}&d={DATUM.NAOK}&c={CODE.NAOK}
+
+   Optional "Endnachricht" ändern in:
+   "Vielen Dank. Sie werden zum Ergebnis weitergeleitet."
+
+3. LIMESURVEY: AUTOMATISCH WEITERLEITEN
+   → Einstellungen → Präsentation → "Automatisch zur End-URL weiterleiten" = AN
+   → Speichern
+
+4. TEST
+   Ein Test-Interview komplett durchklicken (Code z. B. "TEST") und abschicken.
+   Es muss die Ergebnisseite mit Code, Datum, Alter und beiden Tabellen erscheinen.
+   "PDF herunterladen" prüfen. Den Test-Datensatz danach in LimeSurvey löschen
+   oder als Test kennzeichnen.
+
+DATENSCHUTZ
+   Die Werte stehen nur im #-Teil der Adresse. Dieser Teil wird vom Browser nie an
+   einen Server geschickt und taucht in keinem Server-Log auf. Die Seite entfernt
+   ihn sofort aus der Adresszeile und hält die Daten nur im geöffneten Tab.
+   Übertragen werden nur Bereichsergebnisse und Zählwerte, keine Einzelantworten.
+
+MAIL-VERSAND (folgt)
+   Sobald der Text vom Fachzentrum da ist, wird in bsi.js oben die Konstante MAIL
+   gefüllt. Dann erscheint der Button "Per E-Mail senden" automatisch.
