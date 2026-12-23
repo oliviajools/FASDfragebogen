@@ -1,0 +1,161 @@
+/* FASD-Fachzentrum Hamburg – custom.css für extends_fruity_twentythree_fasq (Stand 23.12.2026) */
+/* --- Grün (#14AE5C) des Standard-Themes durch FASD-Navy ersetzen ---
+   Abgeleitet aus fruity_twentythree/css/variations/theme_apple.css (LimeSurvey 7.16),
+   nur teilnehmerseitige Regeln, nach Eigenschaft zusammengefasst. */
+
+/* Hintergrund Navy */
+.btn-primary, .btn-primary:disabled, .btn-primary.disabled,
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active, .btn-primary:active:focus,
+.btn-outline-primary:hover,
+.btn-check:checked + .btn-outline-primary, .btn-check:active + .btn-outline-primary, .btn-outline-primary:active, .btn-outline-primary.active,
+.btn-check + .btn-primary:active, .btn-check + .btn-primary.active, .btn-check:active + .btn-primary,
+.btn-check:checked + .btn-primary, .btn-check:checked + .btn-primary:focus, .btn-check:focus:checked + .btn-primary,
+.fruity_twentythree .input-group-addon, .input-group-text, label .input-group-text,
+.fruity_twentythree .label-primary, .fruity_twentythree .label-success,
+body .answer-item label::after,
+.radio-item label::after, .radio-item input[type="radio"] + label::after, .radio-item input[type="radio"]:checked + label::after,
+input[type="checkbox"]:checked::after, .checkbox input[type="checkbox"]:checked::after, .checkbox-inline input[type="checkbox"]:checked::after,
+.tempus-dominus-widget button,
+.tempus-dominus-widget .date-container-days div:not(.no-highlight).active,
+.tempus-dominus-widget .date-container-months div:not(.no-highlight).active,
+.tempus-dominus-widget .date-container-years div:not(.no-highlight).active,
+.tempus-dominus-widget .date-container-decades div:not(.no-highlight).active,
+.slider-list .slider .slider-handle, .slider-list .slider .slider-selection,
+.progress-bar, .list-group-item-success,
+li.imageselect-listitem .imageselect-container input.imageselect-checkbox:checked + label + .imageselect-radiobutton::after,
+.dropdown-menu:not(.inner) > li > a:hover, .dropdown-menu:not(.inner) > li > button:hover,
+.dropdown-menu:not(.inner) > li > a:focus, .dropdown-menu:not(.inner) > li > button:focus,
+.dropdown-menu:not(.inner) > .active > a,
+.answer-container .bootstrap-select li.selected > .dropdown-item,
+.answer-container .bootstrap-select li.selected > .dropdown-item:hover,
+.answer-container .bootstrap-select li.selected > .dropdown-item.active {
+  background-color: #1f3c6e !important;
+}
+
+/* Rahmen Navy */
+.btn-primary, .btn-primary:disabled, .btn-primary.disabled,
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active,
+.btn-outline-primary, .btn-outline-primary:hover, .btn-outline-primary:focus, .btn-outline-primary:active, .btn-outline-primary.active,
+.btn-check:checked + .btn-outline-primary, .btn-check:checked + .btn-primary, .btn-check:active + .btn-primary,
+.border-primary, .success-border,
+.radio-item input[type="radio"]:checked + label::before,
+.checkbox-item input[type="checkbox"]:checked + label::before,
+input[type="checkbox"]:checked::after, .checkbox input[type="checkbox"]:checked::after,
+.tempus-dominus-widget button,
+.privacy .checkbox-item label::before,
+.form-change-lang #language-changer-select:focus,
+li.imageselect-listitem .imageselect-container input.imageselect-checkbox:checked + label,
+li.imageselect-listitem .imageselect-container input.imageselect-checkbox:checked + label + .imageselect-radiobutton::before,
+input.imageselect-checkbox:checked ~ .imageselect-select::before,
+.select-sortable-lists:not(.ranking-advanced-style) .ranking-sorted-items .sortable-item,
+.ranking-advanced-style .sortable-rank, .ranking-advanced-style .ranking-advanced-sorted-items .sortable-item,
+.numeric-multi .ls-group-total-separator hr {
+  border-color: #1f3c6e !important;
+}
+.tempus-dominus-widget .date-container-days div:not(.no-highlight).today::before,
+.slider.slider-horizontal .slider-tick.triangle, .slider.slider-horizontal .slider-handle.triangle {
+  border-bottom-color: #1f3c6e !important;
+}
+
+/* Schrift Navy */
+a, .link-primary, .btn-link, .btn-link:hover, .btn-link:focus,
+.btn-outline-primary, .btn-outline-primary:disabled, .btn-outline-primary.disabled,
+.radio-item input[type="radio"]:checked + label,
+.checkbox-item input[type="checkbox"]:checked + label,
+.checkbox-item input[type="checkbox"]:checked + label::after,
+li.radio-text-item:has(input[type="radio"][value="-oth-"]:checked) .othertext-suffix-label,
+li.checkbox-text-item:has(input.other-checkbox:checked) .othertext-suffix-label,
+.slider-tick.custom::before, .slider-list .slider .slider-handle.custom::before, .slider-list .slider .tooltip .tooltip-inner,
+.has-success .help-block, .has-success .control-label, .has-success .radio, .has-success .checkbox,
+.form-change-lang #language-changer-select, .form-change-lang #lang-select::after,
+input.imageselect-checkbox:checked ~ .imageselect-select::after,
+.ranking-advanced-style .sortable-rank .selector__index_row,
+.numeric-multi .ls-group-total .control-label, .numeric-multi .dynamic-total.text-success,
+.fruity_twentythree .em-function {
+  color: #1f3c6e !important;
+}
+
+/* Weiße Schrift auf Navy */
+.btn-primary, .btn-primary:hover, .btn-primary:focus, .btn-primary:active, .btn-primary.active,
+.btn-outline-primary:hover, .btn-outline-primary:active, .btn-outline-primary.active,
+.btn-check:checked + .btn-outline-primary, .btn-check:checked + .btn-primary {
+  color: #fff !important;
+}
+
+/* Fokus-Schatten */
+.btn-check:focus + .btn-outline-primary, .btn-outline-primary:focus,
+.btn-check:checked + .btn-outline-primary:focus {
+  box-shadow: 0 0 0 .25rem rgba(31, 60, 110, .5) !important;
+}
+.has-success .form-control, .has-success .form-control:focus { box-shadow: 4px 4px 0 #1f3c6e !important; }
+
+/* =====================================================================
+   FASD-Fachzentrum Hamburg – Design für LimeSurvey (Fruity TwentyThree)
+   Farben wie fasd-fachzentrum.hamburg und die Ergebnisseiten:
+   Navy #1f3c6e · Gelb #f5b914 · Hellblau #c8e2ec
+   ===================================================================== */
+:root {
+  --fasd-navy: #1f3c6e; --fasd-navy-dark: #142a52; --fasd-gold: #f5b914;
+  --fasd-sky: #c8e2ec; --fasd-sky-light: #e2eff5; --fasd-border: #b8d4e0;
+  --bs-primary: #1f3c6e; --bs-primary-rgb: 31, 60, 110;
+  --bs-link-color: #1f3c6e; --bs-link-hover-color: #142a52;
+}
+
+/* Seite */
+body.fruity_twentythree { background: var(--fasd-sky) !important; color: var(--fasd-navy); }
+.fruity_twentythree #outerframeContainer { max-width: 980px; margin-left: auto; margin-right: auto; padding-bottom: 48px; }
+.fruity_twentythree a { color: var(--fasd-navy); }
+.fruity_twentythree a:hover { color: var(--fasd-navy-dark); }
+
+/* Kopfleiste mit gelb-blauem Streifen */
+.fruity_twentythree #survey-nav { background: #fff !important; box-shadow: 0 2px 10px rgba(31,60,110,.10); border-bottom: 0; }
+.fruity_twentythree #survey-nav::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 4px;
+  background: linear-gradient(90deg, var(--fasd-navy) 0 60%, var(--fasd-gold) 60% 100%); }
+
+/* Titel und Willkommen als Karte */
+.fruity_twentythree .survey-name { color: var(--fasd-navy); font-weight: 700; letter-spacing: -.01em; }
+.fruity_twentythree #welcome-container,
+.fruity_twentythree .survey-welcome { background: #fff; border: 1px solid var(--fasd-border); border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(31,60,110,.10); padding: 28px 32px; margin: 18px 0; position: relative; overflow: hidden; }
+.fruity_twentythree #welcome-container .survey-welcome { border: 0; box-shadow: none; padding: 0; margin: 0; }
+.fruity_twentythree #welcome-container::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: linear-gradient(90deg, var(--fasd-navy) 0 60%, var(--fasd-gold) 60% 100%); }
+
+/* Gruppen-Überschrift */
+.fruity_twentythree .group-title { color: var(--fasd-navy); font-weight: 700; padding-bottom: 8px; margin-bottom: 18px;
+  border-bottom: 3px solid var(--fasd-gold); display: inline-block; }
+.fruity_twentythree .group-description { color: #5b6b80; }
+
+/* Fragen als weiße Karten */
+.fruity_twentythree .question-container { background: #fff !important; border: 1px solid var(--fasd-border);
+  border-radius: 10px; box-shadow: 0 3px 10px rgba(31,60,110,.07); padding: 22px 26px !important; margin: 0 0 16px !important; }
+.fruity_twentythree .question-container .question-text,
+.fruity_twentythree .question-container .ls-label-question { color: var(--fasd-navy); font-weight: 600; }
+.fruity_twentythree .question-container .question-number,
+.fruity_twentythree .question-container .ls-question-number { color: var(--fasd-gold); font-weight: 800; }
+.fruity_twentythree .question-help-container, .fruity_twentythree .ls-questionhelp { color: #5b6b80; }
+.fruity_twentythree .asterisk, .fruity_twentythree .text-danger.asterisk { color: #b4232a; }
+
+/* Buttons */
+.fruity_twentythree .btn-primary { color: #fff !important; font-weight: 700; border-radius: 8px; }
+.fruity_twentythree .btn-primary:hover, .fruity_twentythree .btn-primary:focus { background-color: var(--fasd-navy-dark) !important; border-color: var(--fasd-navy-dark) !important; }
+.fruity_twentythree #ls-button-submit { padding-left: 28px; padding-right: 28px; }
+.fruity_twentythree .ls-button-label.btn-primary:not(.active) { background: #fff !important; color: var(--fasd-navy) !important; border: 1px solid var(--fasd-border) !important; }
+.fruity_twentythree .btn-check:checked + .ls-button-label,
+.fruity_twentythree .ls-button-label.active { background: var(--fasd-navy) !important; color: #fff !important; border-color: var(--fasd-navy) !important; }
+
+/* Eingabefelder */
+.fruity_twentythree .form-control:focus, .fruity_twentythree .form-select:focus {
+  border-color: var(--fasd-navy) !important; box-shadow: 0 0 0 .2rem rgba(31,60,110,.18) !important; }
+
+/* Fortschrittsbalken */
+.fruity_twentythree .progress { background: var(--fasd-sky-light); }
+.fruity_twentythree .progress-bar { background: var(--fasd-gold) !important; color: var(--fasd-navy) !important; font-weight: 700; }
+
+/* Tabellen (z. B. Mindestkriterien) */
+.fruity_twentythree .question-container table.table { border-color: var(--fasd-border); }
+.fruity_twentythree .question-container table.table th { background: var(--fasd-sky-light); color: var(--fasd-navy); }
+
+/* Fehlermeldungen */
+.fruity_twentythree .ls-question-mandatory, .fruity_twentythree .ls-em-error { color: #b4232a; }
+
