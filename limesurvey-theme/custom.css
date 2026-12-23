@@ -159,3 +159,11 @@ body.fruity_twentythree { background: var(--fasd-sky) !important; color: var(--f
 /* Fehlermeldungen */
 .fruity_twentythree .ls-question-mandatory, .fruity_twentythree .ls-em-error { color: #b4232a; }
 
+/* Bereichsüberschriften (Textanzeige-Fragen mit Navy-Unterstrich, z. B. BSI „1. Kindheit“)
+   als Zwischenüberschrift statt als Karte */
+.fruity_twentythree .question-container.boilerplate:has(p[style*="border-bottom:2px solid"]) {
+  background: transparent !important; border: 0 !important; box-shadow: none !important;
+  padding: 0 !important; margin: 26px 0 10px !important;
+}
+.fruity_twentythree .question-container.boilerplate:has(p[style*="border-bottom:2px solid"]) .question-title-container { padding: 0; margin: 0; }
+.fruity_twentythree .question-container.boilerplate p[style*="border-bottom:2px solid"] { margin-top: 0 !important; }
